@@ -1,4 +1,6 @@
 # ClientAdmin — RV There Yet?
+<img width="345" height="460" alt="image" src="https://github.com/user-attachments/assets/eddc679b-ea2f-45d0-93fc-d6759474a5df" />
+
 
 **English** | [Русский](#русский)
 
