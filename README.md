@@ -2,6 +2,12 @@
 
 Клиентский Lua-мод для **RV There Yet?** на **UE4SS v4.0.0**. Работает локально на клиенте, не вызывает серверные функции и не спавнит предметы.
 
+## Скачать
+
+Готовый архив: [Releases](https://github.com/Ronik3/rv-there-yet-clientadmin/releases/latest).
+
+Внутри архива — папка `ClientAdmin` с `enabled.txt` и `Scripts/main.lua`. Распакуйте её в папку `Mods` UE4SS.
+
 ## Возможности
 
 - Fly / Noclip — полёт по камере, отключение коллизии и гравитации.
