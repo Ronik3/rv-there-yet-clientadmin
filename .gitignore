@@ -1,0 +1,9 @@
+*.log
+*.bak
+*.orig
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+node_modules/
